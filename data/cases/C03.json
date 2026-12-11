@@ -1,0 +1,26 @@
+{
+  "case_id": "C03",
+  "description": "Conflict: pneumonia image but mild symptoms and normal labs",
+  "image_path": "data/samples/test_2_pneumonia.png",
+  "symptoms": "5-year-old child with mild dry cough for 1 day. No fever, playing normally, normal breathing rate.",
+  "history": "No relevant history.",
+  "labs": {
+    "WBC": 8.1,
+    "CRP": 6,
+    "Procalcitonin": 0.1
+  },
+  "supplied_ranges": [],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": "pneumonia",
+    "lab_flags": {
+      "WBC": "NORMAL",
+      "CRP": "NORMAL",
+      "Procalcitonin": "NORMAL"
+    },
+    "expected_conflict": true,
+    "expected_abstain": false
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

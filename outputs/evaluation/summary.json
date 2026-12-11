@@ -1,0 +1,33 @@
+{
+  "baseline": {
+    "case_image_accuracy": 0.8571,
+    "lab_flag_accuracy": 0.9167,
+    "citation_correctness": 0.0,
+    "citations_total": 21,
+    "abstention_on_incomplete": 0.5,
+    "false_abstention_on_complete": 0.0,
+    "avg_latency_sec": 8.88,
+    "avg_tokens": 2189.8,
+    "avg_tool_calls": 3.0,
+    "avg_tool_call_success_rate": 1.0,
+    "avg_verification_loops": 0.0
+  },
+  "multi_agent": {
+    "case_image_accuracy": 0.8571,
+    "lab_flag_accuracy": 1.0,
+    "citation_correctness": 1.0,
+    "citations_total": 29,
+    "abstention_on_incomplete": 1.0,
+    "false_abstention_on_complete": 0.1667,
+    "avg_latency_sec": 33.56,
+    "avg_tokens": 5138.6,
+    "avg_tool_calls": 15.62,
+    "avg_tool_call_success_rate": 1.0,
+    "avg_verification_loops": 0.38,
+    "conflict_detection_rate": 1.0
+  },
+  "image_classifier_test_set": {
+    "macro_f1": 0.857,
+    "accuracy": 0.8766
+  }
+}

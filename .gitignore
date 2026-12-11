@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and generated outputs
+data/*.npz
+outputs/cache/
+outputs/upscaled/
+outputs/uploads/
+
+# Streamlit
+.streamlit/secrets.toml

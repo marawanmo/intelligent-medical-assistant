@@ -1,0 +1,18 @@
+{
+  "best_val_macro_f1": 0.9696196660482375,
+  "test_accuracy": 0.8766025641025641,
+  "test_macro_f1": 0.8570063836435873,
+  "confusion_matrix": [
+    [
+      158,
+      76
+    ],
+    [
+      1,
+      389
+    ]
+  ],
+  "train_time_sec": 180.3291416168213,
+  "epochs": 15,
+  "image_size": 64
+}

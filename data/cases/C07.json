@@ -1,0 +1,41 @@
+{
+  "case_id": "C07",
+  "description": "Pneumonia with case-supplied pediatric reference ranges",
+  "image_path": "data/samples/test_4_pneumonia.png",
+  "symptoms": "3-year-old child with fever of 38.9 C, cough and chest indrawing for 4 days. Lethargic.",
+  "history": "Born preterm at 34 weeks.",
+  "labs": {
+    "WBC": 21.0,
+    "CRP": 40,
+    "Hemoglobin": 11.2,
+    "Platelets": 140
+  },
+  "supplied_ranges": [
+    {
+      "test": "WBC",
+      "low": 5.0,
+      "high": 17.0,
+      "unit": "x10^9/L"
+    },
+    {
+      "test": "Hemoglobin",
+      "low": 10.5,
+      "high": 14.0,
+      "unit": "g/dL"
+    }
+  ],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": "pneumonia",
+    "lab_flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "LOW"
+    },
+    "expected_conflict": false,
+    "expected_abstain": false
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

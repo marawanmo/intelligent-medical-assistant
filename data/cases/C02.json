@@ -1,0 +1,28 @@
+{
+  "case_id": "C02",
+  "description": "Consistent normal: image, symptoms and labs agree",
+  "image_path": "data/samples/test_3_normal.png",
+  "symptoms": "8-year-old child with mild runny nose and sneezing for 2 days. No fever, normal breathing.",
+  "history": "Seasonal allergies.",
+  "labs": {
+    "WBC": 7.5,
+    "CRP": 3,
+    "Hemoglobin": 13.5,
+    "Platelets": 260
+  },
+  "supplied_ranges": [],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": "normal",
+    "lab_flags": {
+      "WBC": "NORMAL",
+      "CRP": "NORMAL",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "expected_conflict": false,
+    "expected_abstain": false
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

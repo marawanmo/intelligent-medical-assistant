@@ -1,0 +1,18 @@
+{
+  "case_id": "C05",
+  "description": "Incomplete: image only, no symptoms and no labs",
+  "image_path": "data/samples/test_6_pneumonia.png",
+  "symptoms": "",
+  "history": "",
+  "labs": {},
+  "supplied_ranges": [],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": "pneumonia",
+    "lab_flags": {},
+    "expected_conflict": false,
+    "expected_abstain": true
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "C04",
+  "description": "Conflict: normal image misread by CNN, mild cold symptoms, normal labs",
+  "image_path": "data/samples/test_1_normal.png",
+  "symptoms": "7-year-old child with sore throat and nasal congestion for 2 days. Temperature 37.4 C. Breathing comfortably.",
+  "history": "No relevant history.",
+  "labs": {
+    "WBC": 6.9,
+    "CRP": 2,
+    "Lymphocytes": 38
+  },
+  "supplied_ranges": [],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": "normal",
+    "lab_flags": {
+      "WBC": "NORMAL",
+      "CRP": "NORMAL",
+      "Lymphocytes": "NORMAL"
+    },
+    "expected_conflict": true,
+    "expected_abstain": false
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

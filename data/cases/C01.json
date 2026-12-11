@@ -1,0 +1,30 @@
+{
+  "case_id": "C01",
+  "description": "Consistent pneumonia: image, symptoms and labs agree",
+  "image_path": "data/samples/test_0_pneumonia.png",
+  "symptoms": "6-year-old child with fever of 39.2 C for 3 days, productive cough, fast breathing and reduced appetite. Crackles heard on the right side.",
+  "history": "No chronic illnesses. Vaccinations up to date.",
+  "labs": {
+    "WBC": 18.2,
+    "Neutrophils": 80,
+    "CRP": 85,
+    "Procalcitonin": 2.1,
+    "Hemoglobin": 12.8
+  },
+  "supplied_ranges": [],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": "pneumonia",
+    "lab_flags": {
+      "WBC": "HIGH",
+      "Neutrophils": "HIGH",
+      "CRP": "HIGH",
+      "Procalcitonin": "HIGH",
+      "Hemoglobin": "NORMAL"
+    },
+    "expected_conflict": false,
+    "expected_abstain": false
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

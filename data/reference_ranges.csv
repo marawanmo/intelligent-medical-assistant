@@ -1,0 +1,14 @@
+test,display,unit,low,high
+wbc,WBC,x10^9/L,4.0,11.0
+neutrophils,Neutrophils,%,40.0,75.0
+lymphocytes,Lymphocytes,%,20.0,45.0
+hemoglobin,Hemoglobin,g/dL,12.0,17.5
+platelets,Platelets,x10^9/L,150.0,450.0
+crp,CRP,mg/L,0.0,10.0
+procalcitonin,Procalcitonin,ng/mL,0.0,0.5
+esr,ESR,mm/hr,0.0,20.0
+glucose,Glucose (random),mg/dL,70.0,140.0
+creatinine,Creatinine,mg/dL,0.6,1.3
+sodium,Sodium,mmol/L,135.0,145.0
+potassium,Potassium,mmol/L,3.5,5.1
+lactate,Lactate,mmol/L,0.5,2.0

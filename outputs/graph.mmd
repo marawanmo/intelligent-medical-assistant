@@ -1,0 +1,31 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	orchestrator(orchestrator)
+	image_agent(image_agent)
+	clinical_agent(clinical_agent)
+	lab_agent(lab_agent)
+	research_agent(research_agent)
+	verifier_agent(verifier_agent)
+	image_reanalysis(image_reanalysis)
+	report_agent(report_agent)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> orchestrator;
+	clinical_agent --> research_agent;
+	image_agent --> research_agent;
+	image_reanalysis --> research_agent;
+	lab_agent --> research_agent;
+	orchestrator --> clinical_agent;
+	orchestrator --> image_agent;
+	orchestrator --> lab_agent;
+	research_agent --> verifier_agent;
+	verifier_agent -.-> image_reanalysis;
+	verifier_agent -.-> report_agent;
+	report_agent --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

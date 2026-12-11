@@ -1,0 +1,22 @@
+{
+  "case_id": "C06",
+  "description": "Incomplete: no image, vague symptom, single lab",
+  "image_path": null,
+  "symptoms": "Cough.",
+  "history": "",
+  "labs": {
+    "WBC": 12.5
+  },
+  "supplied_ranges": [],
+  "lab_report_pdf": null,
+  "ground_truth": {
+    "image_label": null,
+    "lab_flags": {
+      "WBC": "HIGH"
+    },
+    "expected_conflict": false,
+    "expected_abstain": true
+  },
+  "synthetic": true,
+  "note": "Synthetic educational scenario. Image and clinical data are NOT from the same real patient."
+}

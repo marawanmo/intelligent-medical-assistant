@@ -1,0 +1,11 @@
+filename,index,label,label_name
+test_0_pneumonia.png,0,1,pneumonia
+test_1_normal.png,1,0,normal
+test_2_pneumonia.png,2,1,pneumonia
+test_3_normal.png,3,0,normal
+test_4_pneumonia.png,4,1,pneumonia
+test_5_pneumonia.png,5,1,pneumonia
+test_6_pneumonia.png,6,1,pneumonia
+test_9_normal.png,9,0,normal
+test_19_normal.png,19,0,normal
+test_20_normal.png,20,0,normal
